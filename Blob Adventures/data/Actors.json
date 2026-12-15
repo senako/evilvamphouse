@@ -1,0 +1,11 @@
+[
+null,
+{"id":1,"battlerName":"Actor1_1","characterIndex":0,"characterName":"vampirehousepeople","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"PLAYER","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"Actor1_8","characterIndex":7,"characterName":"Actor1","classId":4,"equips":[2,1,2,3,0],"faceIndex":1,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"The Librarian","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"Actor3_8","characterIndex":7,"characterName":"Actor3","classId":2,"equips":[3,0,2,3,4],"faceIndex":2,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"DETECTIVE","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"Actor2_7","characterIndex":6,"characterName":"Actor2","classId":4,"equips":[4,0,2,3,4],"faceIndex":3,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"Naruto","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":4,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"ALTER","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":5,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"BADDIE","nickname":"","note":"","profile":""},
+{"id":7,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":6,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"ZAWMBIE","nickname":"","note":"","profile":""},
+{"id":8,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":7,"faceName":"vampirehouse","traits":[],"initialLevel":1,"maxLevel":99,"name":"MEDUCKA","nickname":"","note":"","profile":""}
+]
