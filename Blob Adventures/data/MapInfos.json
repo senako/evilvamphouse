@@ -19,5 +19,5 @@ null,
 {"id":17,"expanded":true,"name":"floating zone","order":19,"parentId":16,"scrollX":819,"scrollY":461},
 {"id":18,"expanded":false,"name":"zone02","order":20,"parentId":16,"scrollX":819,"scrollY":461},
 {"id":19,"expanded":false,"name":"Custodial Closet","order":11,"parentId":12,"scrollX":1092,"scrollY":609.3333333333334},
-{"id":20,"expanded":false,"name":"graveyard","order":12,"parentId":6,"scrollX":832,"scrollY":640}
+{"id":20,"expanded":false,"name":"graveyard","order":12,"parentId":6,"scrollX":819,"scrollY":461}
 ]
